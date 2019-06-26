@@ -71,4 +71,4 @@ _// Bad //_
 - Log in featured with social network (Log in with your Slack/FB/TW etc. account)
 - Confirmation and reminder emails
 
-**What others don't and ScheduleMe do with love** *
+* **What others don't and ScheduleMe do with love**
