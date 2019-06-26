@@ -62,13 +62,13 @@ _// Bad //_
 
 **https://scheduleme.com/**
 
-- **Plug&Play, no sign in required**
-- **No premium content, 100% free**
-- **Content creation such as articles**
-- **Social Network integration (Slack/FB/TW/Discord etc...)**
+- **Plug&Play, no sign in required** *
+- **No premium content, 100% free** *
+- **Content creation such as articles** *
+- **Social Network integration (Slack/FB/TW/Discord etc...)** *
 - No ads (Yes, you read it even without premium content)
 - API integration (Google Calendar/Dashboard/Metrics/Reporting etc...)
 - Log in featured with social network (Log in with your Slack/FB/TW etc. account)
 - Confirmation and reminder emails
 
-** What others don't and ScheduleMe do with love
+**What others don't and ScheduleMe do with love** *
