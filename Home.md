@@ -62,13 +62,26 @@ _// Bad //_
 
 **https://scheduleme.com/**
 
-- **Plug&Play, no sign in required** *
-- **No premium content, 100% free** *
-- **Content creation such as articles** *
-- **Social Network integration (Slack/FB/TW/Discord etc...)** *
+- **Plug&Play, no sign in required**
+- **No premium content, 100% free**
+- **Content creation such as articles**
+- **Social Network integration (Slack/FB/TW/Discord etc...)**
 - No ads (Yes, you read it even without premium content)
 - API integration (Google Calendar/Dashboard/Metrics/Reporting etc...)
 - Log in featured with social network (Log in with your Slack/FB/TW etc. account)
 - Confirmation and reminder emails
 
-**What others don't and ScheduleMe do with love** *
+* What others don't and ScheduleMe do with love
+
+---
+
+## **Personae**
+
+1. Steven - Junior Developer Software
+   https://www.hubspot.com/make-my-persona?persona=-LiJ1-A8D0C1LVhUClGW
+
+2. Daniel - Lead Tech Software
+   https://www.hubspot.com/make-my-persona?persona=-LiJ79qAjSN3TR5NxwgQ
+
+3. Gabriella - Analyst/Conceptor Software
+   https://www.hubspot.com/make-my-persona?persona=-LiJCTrxPUhBSxd_UnSp
