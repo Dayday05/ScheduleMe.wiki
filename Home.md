@@ -15,7 +15,7 @@ But the heart of this application is about scheduling and with all the various t
 
 **https://doodle.com/**
 
-# **Good**
+## **Good**
 
 - Homepage with knowledge to use the app
 - Help section with chatbox/search bar
@@ -23,7 +23,7 @@ But the heart of this application is about scheduling and with all the various t
 - Mobile device support
 - International language
 
-# **Bad**
+## **Bad**
 
 - **Free trials = No permanent free content** \*
 - **Premium** \*
@@ -37,7 +37,7 @@ But the heart of this application is about scheduling and with all the various t
 
 **https://calendly.com/**
 
-# **Good**
+## **Good**
 
 - Homepage with knowledge to use the app
 - API integration such as Goole/Paypal/Zoom etc...
@@ -47,7 +47,7 @@ But the heart of this application is about scheduling and with all the various t
 - International language
 - Video tutorials
 
-# **Bad**
+## **Bad**
 
 - **Free trials = No permanent free content** \*
 - **Premium** \*
@@ -57,8 +57,6 @@ But the heart of this application is about scheduling and with all the various t
 - Ads on free content (trials version)
 
 ---
-
-# ScheduleMe
 
 **https://scheduleme.com/**
 
@@ -77,11 +75,11 @@ But the heart of this application is about scheduling and with all the various t
 
 ## **Personae**
 
-1. Steven - Junior Developer Software
+1. **Steven** - Junior Developer Software
    https://www.hubspot.com/make-my-persona?persona=-LiN-g_i5jy4NYX6MyTv
 
-2. Daniel - Lead Tech Software
+2. **Daniel** - Lead Tech Software
    https://www.hubspot.com/make-my-persona?persona=-LiJ79qAjSN3TR5NxwgQ
 
-3. Gabriella - Analyst/Conceptor Software
+3. **Gabriella** - Analyst/Conceptor Software
    https://www.hubspot.com/make-my-persona?persona=-LiJCTrxPUhBSxd_UnSp
