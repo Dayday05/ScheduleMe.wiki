@@ -1,4 +1,4 @@
-## **ScheduleMe**
+# **ScheduleMe**
 
 **How ?**
 
@@ -11,7 +11,7 @@ But the heart of this application is about scheduling and with all the various t
 
 ---
 
-## **Benchmark**
+# **Benchmark**
 
 **https://doodle.com/**
 
@@ -69,24 +69,23 @@ But the heart of this application is about scheduling and with all the various t
 - Log in featured with social network (Log in with your Slack/FB/TW etc. account)
 - Confirmation and reminder emails
 
-\* What others don't and ScheduleMe do with love
+* What others don't and ScheduleMe do with love
 
 ---
 
-## **Personae**
+# **Personae**
 
-1. **Steven** - Junior Developer Software
+1. Steven - Junior Developer Software
    https://www.hubspot.com/make-my-persona?persona=-LiN-g_i5jy4NYX6MyTv
 
-2. **Daniel** - Lead Tech Software
+2. Daniel - Lead Tech Software
    https://www.hubspot.com/make-my-persona?persona=-LiJ79qAjSN3TR5NxwgQ
 
-3. **Gabriella** - Analyst/Conceptor Software
+3. Gabriella - Analyst/Conceptor Software
    https://www.hubspot.com/make-my-persona?persona=-LiJCTrxPUhBSxd_UnSp
 
 ---
 
-## **Feature List**
+# **Feature List**
 
 https://github.com/Dayday05/ScheduleMe/projects/1
-
