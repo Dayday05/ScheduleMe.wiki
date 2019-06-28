@@ -6,6 +6,8 @@ Here we have 3 users profiles having goals and frustrations, inspired by my surr
 
 ## **Steven - Junior Developer Software**
 
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Steven1.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Steven2.png)
 
 Concerned By
 
@@ -15,6 +17,9 @@ Concerned By
 
 ## **Daniel - Lead Tech Software**
 
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Daniel1.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Daniel2.png)
+
 Concerned By
 
 *[Content Management]()
@@ -22,6 +27,9 @@ Concerned By
 *[Search Management]()
 
 ## **Gabriella - Analyst/Conceptor Software**
+
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Gabriella1.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Gabriella2.png)
 
 Concerned By
 
