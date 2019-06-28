@@ -1,4 +1,4 @@
-![Logo Benchmark](https://i.investopedia.com/dimages/graphics/benchmark.png)
+# ![Logo Benchmark](https://i.investopedia.com/dimages/graphics/benchmark.png)
 
 
 ![Logo Doodle](https://doodle.com/graphics/static/facebookSharingThumbnail.png)
