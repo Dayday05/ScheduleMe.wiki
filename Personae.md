@@ -6,13 +6,12 @@ Here we have 3 users profiles having goals and frustrations, inspired by my surr
 
 ## **Steven - Junior Developer Software**
 
+
 Concerned By
 
 *[Content Management]()
 *[Schedule Management]()
-*
-*
-*
+*[Search Management]()
 
 ## **Daniel - Lead Tech Software**
 
@@ -20,9 +19,7 @@ Concerned By
 
 *[Content Management]()
 *[Schedule Management]()
-*
-*
-*
+*[Search Management]()
 
 ## **Gabriella - Analyst/Conceptor Software**
 
@@ -30,8 +27,5 @@ Concerned By
 
 *[Content Management]()
 *[Schedule Management]()
-*
-*
-*
-
+*[Search Management]()
 
