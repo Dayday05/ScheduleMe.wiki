@@ -11,9 +11,9 @@ Here we have 3 users profiles having goals and frustrations, inspired by my surr
 
 Concerned By
 
-*[Content Management]()
-*[Schedule Management]()
-*[Search Management]()
+* [Content Management]()
+* [Schedule Management]()
+* [Search Management]()
 
 ## **Daniel - Lead Tech Software**
 
@@ -22,9 +22,9 @@ Concerned By
 
 Concerned By
 
-*[Content Management]()
-*[Schedule Management]()
-*[Search Management]()
+* [Content Management]()
+* [Schedule Management]()
+* [Search Management]()
 
 ## **Gabriella - Analyst/Conceptor Software**
 
@@ -33,7 +33,6 @@ Concerned By
 
 Concerned By
 
-*[Content Management]()
-*[Schedule Management]()
-*[Search Management]()
-
+* [Content Management]()
+* [Schedule Management]()
+* [Search Management]()
