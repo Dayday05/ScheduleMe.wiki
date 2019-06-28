@@ -1,6 +1,6 @@
 # **ScheduleMe**
 
-[logo]: https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/logo/logo.png
+![ScheduleMe Logo](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/logo/logo.png)
 
 **How ?**
 
