@@ -1,1 +1,1 @@
-WIP
+![Logo Benchmark](https://i.investopedia.com/dimages/graphics/benchmark.png)
