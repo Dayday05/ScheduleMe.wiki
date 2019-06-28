@@ -24,6 +24,7 @@
 - No API integration
 
 ---
+
 ![Calendly Logo](https://www.lafabriquedunet.fr/wp-content/uploads/2018/10/calendly-logo.png)
 
 **https://calendly.com/**
@@ -48,6 +49,8 @@
 - Ads on free content (trials version)
 
 ---
+
+![ScheduleMe Logo](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/logo/twitter_header_photo_2.png)
 
 **https://scheduleme.com/**
 
