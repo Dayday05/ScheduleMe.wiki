@@ -11,6 +11,7 @@ You can find here the main features provided by ScheduleMe
        - Creating event
        - Editing event
        - Notifying event
+       - Commenting event
        - Managing list events
 ### **[Search Management](https://github.com/Dayday05/ScheduleMe/issues/9)**
        - Searchbar
@@ -21,6 +22,5 @@ You can find here the main features provided by ScheduleMe
        - Sign in with social network API
 ### **[External API](https://github.com/Dayday05/ScheduleMe/issues/22)**
        - Calendar
-       - Chabox
-       - Notify API
+       - Instant Message API
   
