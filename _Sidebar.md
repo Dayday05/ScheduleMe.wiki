@@ -8,5 +8,5 @@
 * [Sitemap](https://github.com/Dayday05/ScheduleMe/wiki/Sitemap)
    * [UserJourney - Steven](https://www.hubspot.com/make-my-persona?persona=-LiN-g_i5jy4NYX6MyTv)
    * [UserJourney - Daniel](https://www.hubspot.com/make-my-persona?persona=-LiO6VwGx3YfSFeQPaEq)
-   * [UserJourney - Gabriella](https://www.hubspot.com/make-my-persona?persona=-
+   * [UserJourney - Gabriella](https://www.hubspot.com/make-my-persona?persona=-LiO6VwGx3YfSFeQPaEq)
 * [Wireframes](https://github.com/Dayday05/ScheduleMe/wiki/Wireframes)
