@@ -2,23 +2,21 @@
 
 You can find here the main features provided by ScheduleMe
 
-### **[Content Management](https://github.com/Dayday05/ScheduleMe/issues/2)**
-       - Creating content
-       - Editing content
-       - Commenting content
-### **[Schedule Management](https://github.com/Dayday05/ScheduleMe/issues/4)**
-       - Creating event
-       - Editing event
-       - Notifying event
-       - Commenting event
-### **[Search Management](https://github.com/Dayday05/ScheduleMe/issues/9)**
-       - Searchbar
-       - Searching keywords by different languages
-       - Searching by images
-### **[Sign in API](https://github.com/Dayday05/ScheduleMe/issues/8)**
-       - Integrated social network API
-       - Sign in with social network API
+### **[Content Features](https://github.com/Dayday05/ScheduleMe/issues/2)**
+       - Create content
+       - Edit content
+       - Comment content
+       - Add to favorite
+### **[Schedule Features](https://github.com/Dayday05/ScheduleMe/issues/3)**
+       - Create event
+       - Edit event
+       - Comment event
+       - Add to favorite
+### **[General Features](https://github.com/Dayday05/ScheduleMe/issues/19)**
+       - Search
+       - International Language
+       - Tutoriels
 ### **[External API](https://github.com/Dayday05/ScheduleMe/issues/22)**
        - Calendar
-       - Instant Message API
-  
+       - Instant Message 
+       - Notifying email 
