@@ -6,7 +6,6 @@ You can find here the main features provided by ScheduleMe
        - Creating content
        - Editing content
        - Commenting content
-       - Managing list content
 ### **[Schedule Management](https://github.com/Dayday05/ScheduleMe/issues/4)**
        - Creating event
        - Editing event
