@@ -11,7 +11,6 @@ You can find here the main features provided by ScheduleMe
        - Editing event
        - Notifying event
        - Commenting event
-       - Managing list events
 ### **[Search Management](https://github.com/Dayday05/ScheduleMe/issues/9)**
        - Searchbar
        - Searching keywords by different languages
