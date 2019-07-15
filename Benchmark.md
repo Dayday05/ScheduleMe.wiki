@@ -102,7 +102,6 @@
 
 - Help/Tutorial section
 - Sign up API
--  
 
 ### Bad
 
