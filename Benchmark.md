@@ -5,23 +5,36 @@
 
 **https://doodle.com/**
 
-## **Good**
+## **Business Model**
 
-- Homepage with knowledge to use the app
-- Help section with chatbox/search bar
-- Calendar/Dashboard integration
+### Good
+
+- Calendar/Dashboard
 - Mobile device support
 - International language
+- Survey integration
 
-## **Bad**
+### Bad
 
-- **Free trials = No permanent free content** \*
+- No API integration
 - **Premium** \*
 - **No possibilities for creating content such as articles** \*
+
+## **UI/UX**
+
+### Good
+
+- Information about the mains features of the app on the homepage
+- Help section with chatbox
+- Simple, clear and conscientious interface
+
+### Bad
+
 - **No social network integration (Discord/FB/TW/Slack...)** \*
-- **Creating account required** \*
 - Ads on free content (trials version)
-- No API integration
+- **Creating account required** \*
+- **Free trials = No permanent free content** \*
+
 
 ---
 
@@ -29,27 +42,76 @@
 
 **https://calendly.com/**
 
-## **Good**
+## **Business Model**
 
-- Homepage with knowledge to use the app
+### Good
+
 - API integration such as Goole/Paypal/Zoom etc...
 - Metrics/Reporting support
 - Calendar integration
 - DashBoard integration
 - International language
-- Video tutorials
+- Tutorial section
 
-## **Bad**
+### Bad
 
+- **No possibilities for creating content such as articles** \*
 - **Free trials = No permanent free content** \*
 - **Premium** \*
-- **No possibilities for creating content such as articles** \*
+
+## **UI/UX**
+
+### Good
+
+- Information about the mains features of the app on the homepage
+- Help/Tutorial section
+
+### Bad
+
 - **No social network integration (Discord/FB/TW/Slack...)** \*
 - **Creating account required** \*
 - Ads on free content (trials version)
 
 ---
 
+![Setmore Logo](https://image4.owler.com/logo/setmore-appointments_owler_20160308_191329_original.png)
+
+**https://scheduleme.com/**
+
+## **Business Model**
+
+### Good
+
+- API integration such as Goole/Slack/Instagram etc... 
+- Email reminder feature
+- Website Plugin
+- Metrics/Reporting support
+- Calendar integration
+- DashBoard integration
+- Mobile device support 	 
+
+### Bad
+
+- **Premium** \*
+- **Free trials = No permanent free content** \*
+- **No feature for creating content such as articles** \*
+
+## **UI/UX**
+
+### Good
+
+- Help/Tutorial section
+- Sign up API
+-  
+
+### Bad
+
+- No information about the mains feature of the app on the homepage
+- **No social network integration (Discord/FB/TW/Slack...)** \*
+- **Creating account required** \*
+- Ads on free content (trials version)
+
+---
 ![ScheduleMe Logo](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/logo/twitter_header_photo_2.png)
 
 **https://scheduleme.com/**
