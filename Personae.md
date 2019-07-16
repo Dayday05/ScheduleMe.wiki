@@ -2,14 +2,18 @@
 
 You will find below 3 users profiles having goals and frustrations, inspired by my surroundings at work.
 
-# Personae details
+# **Steven - Junior Developer Software**
 
-## **Steven - Junior Developer Software**
+## **User Details**
 
 ![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Steven1.png)
 ![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Steven2.png)
 
-Concerned By
+## **Storyboard**
+
+![](https://github.com/Dayday05/ScheduleMe/blob/master/assets/personae/My-storyboard-steven.pdf) 
+
+### Concerned By
 
 * [Content Management]()
 * [Schedule Management]()
