@@ -4,8 +4,8 @@
 
 ## **Details**
 
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Steven1.png)
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Steven2.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/StevenDetails-1.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/StevenDetails-2.png)
 
 ## **Storyboard**
 ![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/My-storyboard-steven-1.png)
