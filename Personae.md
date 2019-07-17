@@ -21,8 +21,7 @@
 
 # **Daniel - Lead Tech Software**
 
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Daniel1.png)
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Daniel2.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/DanielDetails.png)
 
 ### Concerned By
 
