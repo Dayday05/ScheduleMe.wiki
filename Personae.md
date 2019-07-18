@@ -21,7 +21,13 @@
 
 # **Daniel - Lead Tech Software**
 
+## **Details**
+
 ![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/DanielDetails.png)
+
+## **Storyboard**
+
+![](https://github.com/Dayday05/ScheduleMe/blob/master/assets/images/profiles/My-storyboard-daniel.png)
 
 ### Concerned By
 
