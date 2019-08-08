@@ -4,12 +4,12 @@
 
 ## **Details**
 
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/StevenDetails-1.png)
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/StevenDetails-2.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/StevenDetails-1.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/StevenDetails-2.png)
 
 ## **Storyboard**
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/My-storyboard-steven-1.png)
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/My-storyboard-steven-2.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/My-storyboard-steven-1.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/My-storyboard-steven-2.png)
 
 ### Concerned By
 
@@ -23,11 +23,11 @@
 
 ## **Details**
 
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/DanielDetails.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/DanielDetails.png)
 
 ## **Storyboard**
 
-![](https://github.com/Dayday05/ScheduleMe/blob/master/assets/images/profiles/My-storyboard-daniel.png)
+![](https://github.com/Dayday05/ScheduleMe/blob/master/assets/images/personae/My-storyboard-daniel.png)
 
 ### Concerned By
 
@@ -39,8 +39,8 @@
 
 # **Gabriella - Analyst/Conceptor Software**
 
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Gabriella1.png)
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/profiles/Gabriella2.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/Gabriella1.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/Gabriella2.png)
 
 ### Concerned By
 
