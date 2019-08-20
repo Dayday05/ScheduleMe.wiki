@@ -3,7 +3,7 @@
 * [Personae](https://github.com/Dayday05/ScheduleMe/wiki/Personae)
    * [Steven - Junior Developer Software](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/StevenDetails-1.png)
    * [Daniel - Lead Tech Software](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/DanielDetails.png)
-   * [Gabriella - Analyst/Conceptor Software](https://www.hubspot.com/make-my-persona?persona=-LiJCTrxPUhBSxd_UnSp)
+   * [Gabriella - Analyst/Conceptor Software](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/GabriellaDetails.png)
 * [Main Features](https://github.com/Dayday05/ScheduleMe/wiki/Main-features)
 * [Sitemap](https://github.com/Dayday05/ScheduleMe/wiki/Sitemap)
    * [UserJourney - Steven](https://www.hubspot.com/make-my-persona?persona=-LiN-g_i5jy4NYX6MyTv)
