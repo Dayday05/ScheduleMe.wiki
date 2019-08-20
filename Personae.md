@@ -39,8 +39,8 @@
 
 # **Gabriella - Analyst/Conceptor Software**
 
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/Gabriella1.png)
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/Gabriella2.png)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/GabriellaDetails.png)
+
 
 ### Concerned By
 
