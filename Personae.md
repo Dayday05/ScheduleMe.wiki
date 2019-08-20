@@ -41,6 +41,9 @@
 
 ![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/GabriellaDetails.png)
 
+## **Storyboard**
+
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/images/personae/My-storyboard-gabriella.png)
 
 ### Concerned By
 
