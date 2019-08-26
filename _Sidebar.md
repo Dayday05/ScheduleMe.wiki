@@ -10,4 +10,4 @@
    * [UserJourney - Daniel](https://www.hubspot.com/make-my-persona?persona=-LiO6VwGx3YfSFeQPaEq)
    * [UserJourney - Gabriella](https://www.hubspot.com/make-my-persona?persona=-LiO6VwGx3YfSFeQPaEq)
 * [Wireframes](https://github.com/Dayday05/ScheduleMe/wiki/Wireframes)
-   * [Wireframes - HandDraw](https://www.hubspot.com/make-my-persona?persona=-LiO6VwGx3YfSFeQPaEq)
+   * [Wireframes - HandDraw](https://github.com/Dayday05/ScheduleMe/wiki/Wireframes---HandDraw)
