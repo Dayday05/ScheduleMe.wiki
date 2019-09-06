@@ -1,6 +1,6 @@
 # Overview
 
-![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/wireframes/hand-draw/IMG_3120.JPG)
+![](https://raw.githubusercontent.com/Dayday05/ScheduleMe/master/assets/wireframes/hand-draw/IMG_3121.JPG)
 
 # 1* Sign In
 
